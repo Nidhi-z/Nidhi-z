@@ -1,26 +1,18 @@
-## Hi, I'm Nidhi 👋
+# Hi, I'm Nidhi! 👋
 
-🎓 Computer Science student  
-💻 Creating meaningful web solutions with a focus on real-world impact  
-🌱 Enhancing problem-solving skills and exploring AI and emerging technologies  
+Computer Engineering student exploring software development, AI, and automation. I love turning ideas into working applications and learning by building.
 
+## 🌷 A little about me
 
-### 🛠 Tech Stack
-- **Languages:** Java, Python  
-- **Frontend:** HTML, CSS, Bootstrap
-- **Backend:** PHP
-- **Database:** MySQL 
-- **Tools:** Git, GitHub  
+- Interested in software development and AI/ML
+- Learning DSA and exploring new technologies
+- Enjoy building practical projects and experimenting with ideas
 
+## 🛠️ Languages & Tools
 
+- **Languages:** Java · Python · JavaScript · PHP
+- **Web Development:** HTML · CSS · Bootstrap
+- **Databases:** MySQL · SQLite
+- **Tools:** Git · GitHub · Streamlit
 
-### 📌 What I’m Working On
-- Building small real-world projects  
-- Strengthening problem-solving skills  
-- Exploring backend fundamentals  
-
-
-### ✨ Goals
-- Be consistent with coding  
-- Create meaningful projects  
-- Grow step by step as a developer
+Code, curiosity, and a lot of coffee. ☕
