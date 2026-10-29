@@ -1,6 +1,6 @@
 # Hi, I'm Nidhi! 👋
 
-Computer Engineering student exploring software development, AI, and automation. I love turning ideas into working applications and learning by building.
+Computer Science Engineering student exploring software development, AI, and automation. I love turning ideas into working applications and learning by building.
 
 ## 🌷 A little about me
 
