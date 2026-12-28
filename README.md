@@ -13,6 +13,6 @@ Computer Science Engineering student exploring software development, AI, and aut
 - **Languages:** Java · Python · JavaScript · PHP
 - **Web Development:** HTML · CSS · Bootstrap
 - **Databases:** MySQL · SQLite
-- **Tools:** Git · GitHub · Streamlit
+- **Tools:** Git · GitHub  
 
 Code, curiosity, and a lot of coffee. ☕
